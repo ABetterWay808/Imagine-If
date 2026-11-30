@@ -6,7 +6,7 @@ A two-player pass-and-play party game where adults co-design a joyful post-capit
 
 ## Play it
 
-Play at: `[Add your GitHub Pages web address here]`
+Play at: https://abetterway808.github.io/Imagine-If/
 
 You need one phone or computer with a shared screen and 2 adult players.
 
